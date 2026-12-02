@@ -1,0 +1,35 @@
+# Compiled
+*.class
+*.jar
+*.war
+*.ear
+target/
+out/
+build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Database (не коммитить рабочую БД с данными)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+rescue_hub.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Maven
+dependency-reduced-pom.xml
